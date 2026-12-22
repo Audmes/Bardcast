@@ -1,0 +1,23 @@
+@use '../../styles/tokens' as *;
+
+.role-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+
+  &__button {
+    padding: 0.45rem 0.85rem;
+    border: 1px solid $border-subtle;
+    border-radius: $radius;
+    background: $bg-surface;
+    color: $text-main;
+    cursor: pointer;
+
+    &--active {
+      border-color: $accent;
+      background: $bg-accent-soft;
+      font-weight: 600;
+    }
+  }
+}

@@ -1,0 +1,21 @@
+@use '../../styles/tokens' as *;
+
+.voice-picker {
+  margin-bottom: 1.25rem;
+
+  &__label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+  }
+
+  &__select {
+    width: 100%;
+    padding: 0.55rem 0.7rem;
+    border: 1px solid $border-subtle;
+    border-radius: $radius;
+    background: $bg-surface;
+    color: $text-main;
+    font-size: 0.95rem;
+  }
+}

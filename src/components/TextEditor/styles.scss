@@ -1,0 +1,19 @@
+@use '../../styles/tokens' as *;
+
+.text-editor {
+  margin-bottom: 1.25rem;
+
+  &__textarea {
+    width: 100%;
+    padding: 0.85rem;
+    border: 1px solid $border-subtle;
+    border-radius: $radius;
+    background: $bg-surface;
+    color: $text-main;
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.5;
+    resize: vertical;
+    box-sizing: border-box;
+  }
+}
